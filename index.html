@@ -1,0 +1,154 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="Pato Proyecto: web escolar de pádel con información, horarios, fotos y video." />
+    <title>Pato Proyecto</title>
+    <link rel="stylesheet" href="styles.css" />
+    <script src="script.js" defer></script>
+  </head>
+  <body>
+    <div class="background-shape background-shape--one"></div>
+    <div class="background-shape background-shape--two"></div>
+
+    <main class="page-shell">
+      <section class="hero card">
+        <div class="hero__content">
+          <span class="eyebrow">Pato Proyecto</span>
+          <h1>Pádel escolar para aprender, moverse y divertirse</h1>
+          <p>
+            Una web sencilla para presentar el club de pádel de la escuela, sus
+            horarios, beneficios y la forma de apuntarse.
+          </p>
+
+          <div class="hero__actions">
+            <button class="primary-button" type="button" data-target="contact">Quiero empezar</button>
+            <button class="secondary-button" type="button" data-target="schedule">Ver horarios</button>
+          </div>
+
+          <div class="hero__stats" aria-label="Datos rápidos">
+            <article>
+              <strong>3</strong>
+              <span>grupos por nivel</span>
+            </article>
+            <article>
+              <strong>2</strong>
+              <span>días por semana</span>
+            </article>
+            <article>
+              <strong>100%</strong>
+              <span>ambiente escolar</span>
+            </article>
+          </div>
+        </div>
+
+        <aside class="hero__panel">
+          <div class="panel-card panel-card--accent">
+            <p class="panel-card__label">Clase de hoy</p>
+            <p class="panel-card__title">Técnica básica y juegos</p>
+            <p class="panel-card__text">Ideal para quienes empiezan desde cero.</p>
+          </div>
+
+          <div class="panel-card">
+            <p class="panel-card__label">Material</p>
+            <p class="panel-card__title">Pala, zapatillas y agua</p>
+            <p class="panel-card__text">Nosotros te explicamos todo paso a paso.</p>
+          </div>
+        </aside>
+      </section>
+
+      <section class="gallery card" aria-label="Fotos y video">
+        <div class="section-heading">
+          <span class="eyebrow">Fotos y video</span>
+          <h2>Momentos del club</h2>
+        </div>
+
+        <div class="gallery__grid">
+          <figure class="media-card">
+            <img src="media/padel-photo-1.svg" alt="Jugadores practicando en la pista de pádel" />
+            <figcaption>Entrenamiento en pista</figcaption>
+          </figure>
+          <figure class="media-card">
+            <img src="media/padel-photo-2.svg" alt="Grupo de estudiantes aprendiendo golpes básicos" />
+            <figcaption>Clase de iniciación</figcaption>
+          </figure>
+          <figure class="media-card media-card--video">
+            <video controls poster="media/padel-video-poster.svg">
+              Tu navegador no soporta video HTML5.
+            </video>
+            <figcaption>Video de ejemplo para reemplazar por uno real</figcaption>
+          </figure>
+        </div>
+      </section>
+
+      <section class="info-grid" aria-label="Información principal">
+        <article class="card info-card">
+          <span class="info-card__icon">01</span>
+          <h2>Qué aprenderás</h2>
+          <p>
+            Golpes básicos, colocación en la pista, reglas simples y trabajo en
+            equipo.
+          </p>
+        </article>
+
+        <article class="card info-card">
+          <span class="info-card__icon">02</span>
+          <h2>Cómo son las clases</h2>
+          <p>
+            Sesiones cortas, ejercicios divertidos y grupos pequeños para que
+            nadie se quede atrás.
+          </p>
+        </article>
+
+        <article class="card info-card">
+          <span class="info-card__icon">03</span>
+          <h2>Para quién es</h2>
+          <p>
+            Para estudiantes que quieran probar un deporte nuevo y mejorar su
+            coordinación.
+          </p>
+        </article>
+      </section>
+
+      <section class="schedule card" aria-label="Horarios">
+        <div class="section-heading">
+          <span class="eyebrow">Horario</span>
+          <h2>Clases semanales</h2>
+        </div>
+
+        <div class="schedule__table">
+          <div>
+            <span>Lunes</span>
+            <strong>17:00 - 18:00</strong>
+          </div>
+          <div>
+            <span>Miércoles</span>
+            <strong>17:00 - 18:00</strong>
+          </div>
+          <div>
+            <span>Viernes</span>
+            <strong>16:30 - 17:30</strong>
+          </div>
+        </div>
+      </section>
+
+      <section class="card contact" aria-label="Contacto">
+        <div class="section-heading">
+          <span class="eyebrow">Contacto</span>
+          <h2>Escríbenos si quieres apuntarte</h2>
+        </div>
+
+        <p>
+          Puedes cambiar este bloque después por un formulario real o el correo
+          del profesor responsable.
+        </p>
+
+        <div class="contact__box">
+          <span id="current-year"></span>
+          <strong>Club de Pádel Escolar</strong>
+        </div>
+      </section>
+    </main>
+  </body>
+</html>

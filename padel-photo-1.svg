@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800" role="img" aria-labelledby="title desc">
+  <title id="title">Entrenamiento de pádel</title>
+  <desc id="desc">Ilustración de una pista de pádel con jugadores entrenando.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" x2="1" y1="0" y2="1">
+      <stop offset="0%" stop-color="#113047" />
+      <stop offset="100%" stop-color="#07101d" />
+    </linearGradient>
+    <linearGradient id="court" x1="0" x2="0" y1="0" y2="1">
+      <stop offset="0%" stop-color="#1f6f52" />
+      <stop offset="100%" stop-color="#134330" />
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="800" fill="url(#bg)" />
+  <circle cx="980" cy="140" r="90" fill="#7ce6c633" />
+  <rect x="140" y="180" width="920" height="420" rx="32" fill="url(#court)" stroke="#d8ffe03a" stroke-width="8" />
+  <g opacity="0.35" stroke="#d8ffe0" stroke-width="8">
+    <line x1="600" y1="180" x2="600" y2="600" />
+    <line x1="180" y1="390" x2="1020" y2="390" />
+    <rect x="220" y="220" width="760" height="340" rx="18" fill="none" />
+  </g>
+  <g fill="#f8f0d8">
+    <circle cx="420" cy="340" r="34" />
+    <circle cx="780" cy="340" r="34" />
+  </g>
+  <g fill="#f3c57a">
+    <rect x="395" y="374" width="50" height="110" rx="22" />
+    <rect x="755" y="374" width="50" height="110" rx="22" />
+  </g>
+  <g stroke="#f8f0d8" stroke-linecap="round" stroke-width="18">
+    <line x1="420" y1="485" x2="380" y2="560" />
+    <line x1="420" y1="485" x2="470" y2="560" />
+    <line x1="780" y1="485" x2="740" y2="560" />
+    <line x1="780" y1="485" x2="840" y2="558" />
+    <line x1="404" y1="410" x2="355" y2="455" />
+    <line x1="806" y1="410" x2="858" y2="440" />
+  </g>
+  <circle cx="865" cy="280" r="16" fill="#f6e58d" />
+</svg>

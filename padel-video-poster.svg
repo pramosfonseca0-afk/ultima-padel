@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800" role="img" aria-labelledby="title desc">
+  <title id="title">Video de pádel</title>
+  <desc id="desc">Imagen de portada para un video de ejemplo de pádel.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" x2="1" y1="0" y2="1">
+      <stop offset="0%" stop-color="#07101d" />
+      <stop offset="100%" stop-color="#16314a" />
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="800" fill="url(#bg)" />
+  <rect x="200" y="190" width="800" height="420" rx="34" fill="#0f2435" stroke="#7ce6c638" stroke-width="8" />
+  <circle cx="600" cy="400" r="110" fill="#7ce6c633" />
+  <polygon points="565,340 685,400 565,460" fill="#7ce6c6" />
+  <text x="600" y="640" fill="#eef2ff" font-family="Trebuchet MS, sans-serif" font-size="48" text-anchor="middle">Video de ejemplo</text>
+</svg>
